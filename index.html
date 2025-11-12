@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hola Mundo</title>
+    <style>
+        @import "https://cdn.jsdelivr.net/npm/bulma@1.0.4/css/bulma.min.css";
+        h1 {
+            font-size: large;
+            font-family: fantasy;
+            color: purple;
+        }
+
+        label{
+            font-size: medium;
+            color: blueviolet;
+            font-family: cursive;
+        }
+        #label_contraseña{
+            font-size: smaller;
+            font-family: 'Times New Roman', Times, serif;
+            color: black;
+        }
+        .input_texto{
+            font-size: medium;
+            font-family: 'Times New Roman', Times, serif;
+            color: blue;
+        }
+        #divUsuario label{
+            font-size: small;
+            color:deeppink;
+            background-color: greenyellow;
+        }
+        #divSubmit input:hover{
+            color: pink;
+            font-size: large;
+            width: 50 px;
+            height: 100 px;
+        }
+         #divSubmit input:active{
+            color: rebeccapurple;
+            font-size: large;
+            width: 40 px;
+            height: 30 px;
+        }
+         #divSubmit input:focus{
+            color: orangered;
+            font-size: large;
+            width: 50 px;
+            height: 100 px;
+        }
+        @media (prefers-color-scheme: dark){
+            body{
+                background-color: black;
+                color: aliceblue;
+            }
+        }
+        @media (min-width:400px){
+            body{
+                background-color: pink;
+                font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+                
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1 class="titulos" id="titulo1"> Mi formulario </h1>
+    <form id="form1">
+        <div class="div" id="divPrincipal" style="background-color: greenyellow;">
+            <div class="divCampo" id="divUsuario" >
+                <label>Usuario</label>
+                <input class= "input_texto" type="text">
+            </div>
+            <div class="divCampo" id="divContraseña">
+                <label id="label_contraseña">Contraseña</label>
+                <input class= "input_texto" type="text">
+            </div>
+            <div class="divCampo" id="divSubmit">
+                <input type="submit" id="boton_submit">
+            </div>
+        </div>
+    </form>
+</body>
+<script src="variables.js"></script>
+</html>
